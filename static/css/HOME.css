@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  background: #fff;
+}
+
+.left {
+  flex: 1;
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 60px;
+}
+
+.logo-area .logo {
+  width: 35px;
+  height: 35px;
+}
+
+.logo-area h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ff6b00;
+}
+
+.text-area h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.text-area .slogan {
+  font-size: 1rem;
+  color: #444;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.divider .orange {
+  width: 40px;
+  height: 4px;
+  background: #ff6b00;
+  border-radius: 4px;
+}
+
+.divider .gray {
+  width: 20px;
+  height: 4px;
+  background: #333;
+  border-radius: 4px;
+}
+
+/* Contatos */
+.contacts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 40px;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact i {
+  font-size: 20px;
+  color: #394c2d;
+  background: #e7e7e7;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.contact p {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.contact strong {
+  font-weight: 600;
+}
+
+/* LADO DIREITO */
+.right {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape {
+  position: absolute;
+  width: 180%;
+  height: 80%;
+  background: #ff8c42;
+  top: 20%;
+  left: -40%;
+  transform: rotate(45deg);
+  border-radius: 30px;
+  box-shadow: 0px 0px 14px rgba(0,0,0,0.1);
+}
+
+.shape.dark {
+  background: #111;
+  top: 10%;
+  left: -30%;
+  width: 190%;
+}
+
+.shape.white {
+  background: #fff;
+  bottom: -10%;
+  left: -50%;
+  width: 190%;
+  height: 70%;
+}
+
+.logo-large {
+  position: absolute;
+  z-index: 2;
+}
+
+.logo-large img {
+  width: 180px;
+}
